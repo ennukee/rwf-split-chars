@@ -249107,21 +249107,7 @@
           "allScoreColor": "#4787c4"
         },
         "rank": 8,
-        "stream": {
-          "is_featured_stream": false,
-          "activity_record_id": 1448870,
-          "id": "322833243225",
-          "name": "jdotb",
-          "user_id": "89390235",
-          "game_id": "18122",
-          "type": "live",
-          "title": "[DROPS] trying to make myself level | !restedxp",
-          "community_ids": [],
-          "viewer_count": 109,
-          "started_at": "2026-12-23T22:27:23Z",
-          "language": "en",
-          "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jdotb-{width}x{height}.jpg"
-        }
+        "stream": null
       },
       {
         "character": {
@@ -439725,7 +439711,7 @@
         "stream": null
       }
     ],
-    "fetchedAt": "2026-12-24T05:11:45.592Z"
+    "fetchedAt": "2026-12-24T13:24:59.088Z"
   },
   "eu/tarren-mill/Echo": {
     "guild": {
@@ -452415,7 +452401,11 @@
               }
             ]
           },
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -453748,8 +453738,8 @@
           "thumbnail": "tarren-mill/160/177455520-avatar.jpg",
           "itemLevelEquipped": 337,
           "items": {
-            "created_at": "2026-12-05T00:02:03.184Z",
-            "updated_at": "2026-12-05T00:02:03.184Z",
+            "created_at": "2026-12-24T09:24:43.362Z",
+            "updated_at": "2026-12-24T09:24:43.362Z",
             "source": "s3",
             "item_level_equipped": 337,
             "item_level_total": 0,
@@ -454298,10 +454288,10 @@
                 ]
               },
               "trinket1": {
-                "item_id": 270169,
-                "item_level": 344,
-                "icon": "inv_archaeology_orcclans_crackedidol",
-                "name": "Hex Lord's Dooming Idol",
+                "item_id": 270164,
+                "item_level": 334,
+                "icon": "inv_10_tailoring_bag1_color2",
+                "name": "Gebbo's Bottomless Bag",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -454319,7 +454309,7 @@
                 "bonuses": [
                   6652,
                   13335,
-                  13848
+                  12854
                 ]
               },
               "trinket2": {
@@ -465154,7 +465144,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -468744,7 +468738,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -483548,7 +483546,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -498683,7 +498685,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -513603,7 +513609,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -514311,7 +514321,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -572349,7 +572363,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -617276,7 +617294,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -618770,7 +618792,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -673989,7 +674015,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -699572,7 +699602,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -700260,7 +700294,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -737812,8 +737850,8 @@
           "thumbnail": "tarren-mill/53/186885173-avatar.jpg",
           "itemLevelEquipped": 338,
           "items": {
-            "created_at": "2026-11-20T01:57:09.873Z",
-            "updated_at": "2026-11-20T01:57:09.873Z",
+            "created_at": "2026-12-24T10:24:45.703Z",
+            "updated_at": "2026-12-24T10:24:45.703Z",
             "source": "s3",
             "item_level_equipped": 338,
             "item_level_total": 0,
@@ -737838,17 +737876,7 @@
                 "azerite_powers": [
                   null,
                   null,
-                  {
-                    "id": 580,
-                    "spell": {
-                      "id": 0,
-                      "school": 0,
-                      "icon": "inv_misc_questionmark",
-                      "name": "Unknown",
-                      "rank": null
-                    },
-                    "tier": 999
-                  },
+                  null,
                   {
                     "id": 580,
                     "spell": {
@@ -737869,8 +737897,16 @@
                 },
                 "domination_shards": [],
                 "tier": "36",
-                "gems": [],
-                "gems_detail": [],
+                "gems": [
+                  240906
+                ],
+                "gems_detail": [
+                  {
+                    "id": 240906,
+                    "name": "16 Crit & 7 Haste",
+                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_nature_red"
+                  }
+                ],
                 "enchants": [
                   8017
                 ],
@@ -737889,7 +737925,8 @@
                   13848,
                   13692,
                   13698,
-                  1597
+                  1597,
+                  13695
                 ]
               },
               "neck": {
@@ -765417,7 +765454,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -766112,7 +766153,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -808929,7 +808974,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -810350,7 +810399,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -811054,7 +811107,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -819617,7 +819674,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -820338,7 +820399,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -821760,7 +821825,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -822512,7 +822581,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -823273,7 +823346,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -823979,7 +824056,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -824679,7 +824760,11 @@
             }
           },
           "expansionData": null,
-          "patronLevel": null
+          "patronLevel": {
+            "level": 4,
+            "name": "Exalted",
+            "slug": "exalted"
+          }
         },
         "raidProgress": {
           "raid": {
@@ -871865,7 +871950,7 @@
         "stream": null
       }
     ],
-    "fetchedAt": "2026-12-24T05:11:50.567Z"
+    "fetchedAt": "2026-12-24T13:25:04.679Z"
   },
   "eu/twisting-nether/Method": {
     "guild": {
@@ -1212209,8 +1212294,8 @@
           "thumbnail": "draenor/148/190277524-avatar.jpg",
           "itemLevelEquipped": 335,
           "items": {
-            "created_at": "2026-12-23T13:18:01.864Z",
-            "updated_at": "2026-12-23T13:18:01.864Z",
+            "created_at": "2026-12-24T09:32:07.845Z",
+            "updated_at": "2026-12-24T09:32:07.845Z",
             "source": "s3",
             "item_level_equipped": 335,
             "item_level_total": 0,
@@ -1212687,31 +1212772,6 @@
                 ]
               },
               "trinket1": {
-                "item_id": 270169,
-                "item_level": 344,
-                "icon": "inv_archaeology_orcclans_crackedidol",
-                "name": "Hex Lord's Dooming Idol",
-                "item_quality": 4,
-                "is_legendary": false,
-                "is_azerite_armor": false,
-                "azerite_powers": [],
-                "corruption": {
-                  "added": 0,
-                  "resisted": 0,
-                  "total": 0
-                },
-                "domination_shards": [],
-                "gems": [],
-                "gems_detail": [],
-                "enchants": [],
-                "enchants_detail": [],
-                "bonuses": [
-                  6652,
-                  13335,
-                  13848
-                ]
-              },
-              "trinket2": {
                 "item_id": 270168,
                 "item_level": 344,
                 "icon": "inv_10_dungeonjewelry_dragon_trinket_3djardintrophy_green",
@@ -1212736,12 +1212796,37 @@
                   13848
                 ]
               },
+              "trinket2": {
+                "item_id": 270169,
+                "item_level": 344,
+                "icon": "inv_archaeology_orcclans_crackedidol",
+                "name": "Hex Lord's Dooming Idol",
+                "item_quality": 4,
+                "is_legendary": false,
+                "is_azerite_armor": false,
+                "azerite_powers": [],
+                "corruption": {
+                  "added": 0,
+                  "resisted": 0,
+                  "total": 0
+                },
+                "domination_shards": [],
+                "gems": [],
+                "gems_detail": [],
+                "enchants": [],
+                "enchants_detail": [],
+                "bonuses": [
+                  6652,
+                  13335,
+                  13848
+                ]
+              },
               "mainhand": {
-                "item_id": 268211,
+                "item_id": 271092,
                 "item_level": 344,
                 "enchant": 8689,
-                "icon": "inv_sword_1h_ulatek_d_01",
-                "name": "Baleful Hexblade",
+                "icon": "inv_knife_1h_ulatekfang_d_01_spirit",
+                "name": "Jan'thrazet, the Soul Fang",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -1227107,12 +1227192,12 @@
           "talentsDetails": [],
           "gender": "female",
           "thumbnail": "drakthul/156/191240348-avatar.jpg",
-          "itemLevelEquipped": 332,
+          "itemLevelEquipped": 334,
           "items": {
-            "created_at": "2026-12-23T13:00:57.228Z",
-            "updated_at": "2026-12-23T13:00:57.228Z",
+            "created_at": "2026-12-24T05:45:36.365Z",
+            "updated_at": "2026-12-24T05:45:36.365Z",
             "source": "s3",
-            "item_level_equipped": 332,
+            "item_level_equipped": 334,
             "item_level_total": 0,
             "artifact_traits": 0,
             "corruption": {
@@ -1227279,7 +1227364,7 @@
               },
               "back": {
                 "item_id": 272230,
-                "item_level": 318,
+                "item_level": 321,
                 "icon": "inv_cape_plate_outdooramaniloa_c_01",
                 "name": "Pledgebearer's Pall",
                 "item_quality": 4,
@@ -1227299,7 +1227384,7 @@
                 "bonuses": [
                   6652,
                   13662,
-                  12845
+                  12846
                 ]
               },
               "chest": {
@@ -1227423,7 +1227508,7 @@
               },
               "hands": {
                 "item_id": 271493,
-                "item_level": 321,
+                "item_level": 334,
                 "icon": "inv_glove_mail_raidhunterulatek_d_01",
                 "name": "Skulking Viper's Hidepiercers",
                 "item_quality": 4,
@@ -1227442,11 +1227527,12 @@
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
-                  12846,
+                  13334,
                   6652,
+                  14049,
                   13691,
                   13697,
-                  1574
+                  12854
                 ]
               },
               "legs": {
@@ -1227489,7 +1227575,7 @@
               },
               "feet": {
                 "item_id": 272248,
-                "item_level": 328,
+                "item_level": 334,
                 "enchant": 7963,
                 "icon": "inv_boot_mail_outdooramaniloa_c_01",
                 "name": "Galerider's Footguards",
@@ -1227517,7 +1227603,7 @@
                 ],
                 "bonuses": [
                   13662,
-                  12852
+                  12854
                 ]
               },
               "finger1": {
@@ -1238000,6 +1238086,6 @@
         "stream": null
       }
     ],
-    "fetchedAt": "2026-12-24T05:11:54.748Z"
+    "fetchedAt": "2026-12-24T13:25:10.516Z"
   }
 }
