@@ -170106,12 +170106,12 @@
           "talentsDetails": [],
           "gender": "female",
           "thumbnail": "illidan/224/234556896-avatar.jpg",
-          "itemLevelEquipped": 334,
+          "itemLevelEquipped": 335,
           "items": {
-            "created_at": "2026-12-12T22:09:37.736Z",
-            "updated_at": "2026-12-12T22:09:37.736Z",
+            "created_at": "2026-12-24T17:36:55.538Z",
+            "updated_at": "2026-12-24T17:36:55.538Z",
             "source": "s3",
-            "item_level_equipped": 334,
+            "item_level_equipped": 335,
             "item_level_total": 0,
             "artifact_traits": 0,
             "corruption": {
@@ -170123,47 +170123,17 @@
             },
             "items": {
               "head": {
-                "item_id": 281239,
-                "item_level": 318,
+                "item_id": 271456,
+                "item_level": 334,
                 "icon": "inv_helm_plate_raidwarriorulatek_d_01",
-                "name": "Corroded Hulk's Skullcap",
+                "name": "Tempered Horns of the Jade Warlord",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": true,
                 "azerite_powers": [
-                  {
-                    "id": 580,
-                    "spell": {
-                      "id": 0,
-                      "school": 0,
-                      "icon": "inv_misc_questionmark",
-                      "name": "Unknown",
-                      "rank": null
-                    },
-                    "tier": 999
-                  },
-                  {
-                    "id": 580,
-                    "spell": {
-                      "id": 0,
-                      "school": 0,
-                      "icon": "inv_misc_questionmark",
-                      "name": "Unknown",
-                      "rank": null
-                    },
-                    "tier": 999
-                  },
-                  {
-                    "id": 580,
-                    "spell": {
-                      "id": 0,
-                      "school": 0,
-                      "icon": "inv_misc_questionmark",
-                      "name": "Unknown",
-                      "rank": null
-                    },
-                    "tier": 999
-                  },
+                  null,
+                  null,
+                  null,
                   {
                     "id": 580,
                     "spell": {
@@ -170183,17 +170153,21 @@
                   "total": 0
                 },
                 "domination_shards": [],
+                "tier": "36",
                 "gems": [],
                 "gems_detail": [],
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
-                  6652,
-                  13696,
-                  13662,
                   13334,
-                  12849,
-                  14049
+                  6652,
+                  12854,
+                  14049,
+                  13696,
+                  13695,
+                  13692,
+                  13698,
+                  1587
                 ]
               },
               "neck": {
@@ -170608,7 +170582,7 @@
               },
               "finger2": {
                 "item_id": 272147,
-                "item_level": 328,
+                "item_level": 334,
                 "enchant": 7967,
                 "icon": "inv_121_jewelry_ring01_purple",
                 "name": "Colubrine Band",
@@ -170644,7 +170618,7 @@
                 ],
                 "bonuses": [
                   13668,
-                  12852
+                  12854
                 ]
               },
               "trinket1": {
@@ -426559,8 +426533,8 @@
           "thumbnail": "illidan/187/199381179-avatar.jpg",
           "itemLevelEquipped": 335,
           "items": {
-            "created_at": "2026-12-19T13:40:02.587Z",
-            "updated_at": "2026-12-19T13:40:02.587Z",
+            "created_at": "2026-12-24T18:14:24.020Z",
+            "updated_at": "2026-12-24T18:14:24.020Z",
             "source": "s3",
             "item_level_equipped": 335,
             "item_level_total": 0,
@@ -426818,8 +426792,16 @@
                   "total": 0
                 },
                 "domination_shards": [],
-                "gems": [],
-                "gems_detail": [],
+                "gems": [
+                  240908
+                ],
+                "gems_detail": [
+                  {
+                    "id": 240908,
+                    "name": "16 Crit & 7 Mast",
+                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_void_red"
+                  }
+                ],
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
@@ -426827,7 +426809,8 @@
                   13696,
                   13662,
                   13335,
-                  12854
+                  12854,
+                  13695
                 ]
               },
               "wrist": {
@@ -428667,8 +428650,8 @@
           "thumbnail": "illidan/1/236155393-avatar.jpg",
           "itemLevelEquipped": 338,
           "items": {
-            "created_at": "2026-12-19T14:53:45.189Z",
-            "updated_at": "2026-12-19T14:53:45.189Z",
+            "created_at": "2026-12-24T18:03:20.254Z",
+            "updated_at": "2026-12-24T18:03:20.254Z",
             "source": "s3",
             "item_level_equipped": 338,
             "item_level_total": 0,
@@ -428903,8 +428886,16 @@
                   "total": 0
                 },
                 "domination_shards": [],
-                "gems": [],
-                "gems_detail": [],
+                "gems": [
+                  240908
+                ],
+                "gems_detail": [
+                  {
+                    "id": 240908,
+                    "name": "16 Crit & 7 Mast",
+                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_void_red"
+                  }
+                ],
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
@@ -428912,7 +428903,8 @@
                   13696,
                   13662,
                   13335,
-                  12854
+                  12854,
+                  13695
                 ]
               },
               "wrist": {
@@ -430036,8 +430028,8 @@
           "thumbnail": "illidan/242/236155378-avatar.jpg",
           "itemLevelEquipped": 338,
           "items": {
-            "created_at": "2026-12-12T23:05:46.916Z",
-            "updated_at": "2026-12-12T23:05:46.916Z",
+            "created_at": "2026-12-24T18:14:22.125Z",
+            "updated_at": "2026-12-24T18:14:22.125Z",
             "source": "s3",
             "item_level_equipped": 338,
             "item_level_total": 0,
@@ -430324,13 +430316,22 @@
                   "total": 0
                 },
                 "domination_shards": [],
-                "gems": [],
-                "gems_detail": [],
+                "gems": [
+                  240908
+                ],
+                "gems_detail": [
+                  {
+                    "id": 240908,
+                    "name": "16 Crit & 7 Mast",
+                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_void_red"
+                  }
+                ],
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
                   12214,
                   13667,
+                  13695,
                   12497,
                   13751,
                   14001,
@@ -433542,7 +433543,7 @@
         "character": {
           "id": 310365145,
           "persona_id": 41635690,
-          "name": "Thdlockk",
+          "name": "Thdlockk-310365145",
           "class": {
             "id": 9,
             "name": "Warlock",
@@ -433566,7 +433567,7 @@
             "patch": "1.0.0",
             "ordinal": 1
           },
-          "path": "/characters/us/illidan/Thdlockk",
+          "path": "/characters/us/illidan/Thdlockk-310365145",
           "realm": {
             "id": 369,
             "connectedRealmId": 207,
@@ -433592,8 +433593,8 @@
           "thumbnail": "illidan/199/231395527-avatar.jpg",
           "itemLevelEquipped": 334,
           "items": {
-            "created_at": "2026-12-13T06:01:40.404Z",
-            "updated_at": "2026-12-13T06:01:40.404Z",
+            "created_at": "2026-12-24T18:03:34.618Z",
+            "updated_at": "2026-12-24T18:03:34.618Z",
             "source": "s3",
             "item_level_equipped": 334,
             "item_level_total": 0,
@@ -433853,13 +433854,22 @@
                   "total": 0
                 },
                 "domination_shards": [],
-                "gems": [],
-                "gems_detail": [],
+                "gems": [
+                  240908
+                ],
+                "gems_detail": [
+                  {
+                    "id": 240908,
+                    "name": "16 Crit & 7 Mast",
+                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_void_red"
+                  }
+                ],
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
                   12214,
                   13667,
+                  13695,
                   12497,
                   13751,
                   14001,
@@ -437612,7 +437622,7 @@
         "character": {
           "id": 310425442,
           "persona_id": 41635690,
-          "name": "Thdlockj",
+          "name": "Thdlockj-310425442",
           "class": {
             "id": 9,
             "name": "Warlock",
@@ -437636,7 +437646,7 @@
             "patch": "1.0.0",
             "ordinal": 1
           },
-          "path": "/characters/us/illidan/Thdlockj",
+          "path": "/characters/us/illidan/Thdlockj-310425442",
           "realm": {
             "id": 369,
             "connectedRealmId": 207,
@@ -439711,7 +439721,7 @@
         "stream": null
       }
     ],
-    "fetchedAt": "2026-12-24T13:24:59.088Z"
+    "fetchedAt": "2026-12-24T19:49:48.136Z"
   },
   "eu/tarren-mill/Echo": {
     "guild": {
@@ -522010,12 +522020,12 @@
           "talentsDetails": [],
           "gender": "female",
           "thumbnail": "tarren-mill/41/186915369-avatar.jpg",
-          "itemLevelEquipped": 334,
+          "itemLevelEquipped": 333,
           "items": {
-            "created_at": "2026-12-17T18:15:56.776Z",
-            "updated_at": "2026-12-17T18:15:56.776Z",
+            "created_at": "2026-12-24T13:58:51.051Z",
+            "updated_at": "2026-12-24T13:58:51.051Z",
             "source": "s3",
-            "item_level_equipped": 334,
+            "item_level_equipped": 333,
             "item_level_total": 0,
             "artifact_traits": 0,
             "corruption": {
@@ -522027,21 +522037,68 @@
             },
             "items": {
               "head": {
-                "item_id": 268229,
-                "item_level": 334,
+                "item_id": 271456,
+                "item_level": 324,
                 "enchant": 7961,
-                "icon": "inv_helm_plate_raiddeathknightulatek_d_01",
-                "name": "Skullguard of the Risen Sacrifice",
+                "icon": "inv_helm_plate_raidwarriorulatek_d_01",
+                "name": "Tempered Horns of the Jade Warlord",
                 "item_quality": 4,
                 "is_legendary": false,
-                "is_azerite_armor": false,
-                "azerite_powers": [],
+                "is_azerite_armor": true,
+                "azerite_powers": [
+                  {
+                    "id": 580,
+                    "spell": {
+                      "id": 0,
+                      "school": 0,
+                      "icon": "inv_misc_questionmark",
+                      "name": "Unknown",
+                      "rank": null
+                    },
+                    "tier": 999
+                  },
+                  {
+                    "id": 580,
+                    "spell": {
+                      "id": 0,
+                      "school": 0,
+                      "icon": "inv_misc_questionmark",
+                      "name": "Unknown",
+                      "rank": null
+                    },
+                    "tier": 999
+                  },
+                  {
+                    "id": 580,
+                    "spell": {
+                      "id": 0,
+                      "school": 0,
+                      "icon": "inv_misc_questionmark",
+                      "name": "Unknown",
+                      "rank": null
+                    },
+                    "tier": 999
+                  },
+                  {
+                    "id": 580,
+                    "spell": {
+                      "id": 0,
+                      "school": 0,
+                      "icon": "inv_misc_questionmark",
+                      "name": "Unknown",
+                      "rank": null
+                    },
+                    "tier": 999
+                  },
+                  null
+                ],
                 "corruption": {
                   "added": 0,
                   "resisted": 0,
                   "total": 0
                 },
                 "domination_shards": [],
+                "tier": "36",
                 "gems": [],
                 "gems_detail": [],
                 "enchants": [
@@ -522055,11 +522112,12 @@
                   }
                 ],
                 "bonuses": [
-                  41,
-                  13696,
-                  13662,
+                  12851,
                   13335,
-                  12854
+                  13692,
+                  6652,
+                  13696,
+                  13698
                 ]
               },
               "neck": {
@@ -522447,7 +522505,7 @@
               },
               "trinket1": {
                 "item_id": 270175,
-                "item_level": 341,
+                "item_level": 344,
                 "icon": "inv_121_trinket_raid_ulatek_heart",
                 "name": "Voracious Heart of Ula'tek",
                 "item_quality": 4,
@@ -522466,8 +522524,8 @@
                 "enchants_detail": [],
                 "bonuses": [
                   6652,
-                  13334,
-                  12856
+                  13335,
+                  13848
                 ]
               },
               "trinket2": {
@@ -687565,12 +687623,12 @@
           "talentsDetails": [],
           "gender": "female",
           "thumbnail": "tarren-mill/182/189486006-avatar.jpg",
-          "itemLevelEquipped": 304,
+          "itemLevelEquipped": 316,
           "items": {
-            "created_at": "2026-12-23T17:27:27.569Z",
-            "updated_at": "2026-12-23T17:27:27.569Z",
+            "created_at": "2026-12-24T19:13:34.077Z",
+            "updated_at": "2026-12-24T19:13:34.077Z",
             "source": "s3",
-            "item_level_equipped": 304,
+            "item_level_equipped": 316,
             "item_level_total": 0,
             "artifact_traits": 0,
             "corruption": {
@@ -687583,7 +687641,8 @@
             "items": {
               "head": {
                 "item_id": 271456,
-                "item_level": 305,
+                "item_level": 321,
+                "enchant": 8017,
                 "icon": "inv_helm_plate_raidwarriorulatek_d_01",
                 "name": "Tempered Horns of the Jade Warlord",
                 "item_quality": 4,
@@ -687599,21 +687658,29 @@
                 "tier": "36",
                 "gems": [],
                 "gems_detail": [],
-                "enchants": [],
-                "enchants_detail": [],
+                "enchants": [
+                  8017
+                ],
+                "enchants_detail": [
+                  {
+                    "id": 244007,
+                    "name": "Enchant Helm - Empowered Rune of Avoidance",
+                    "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
+                  }
+                ],
                 "bonuses": [
                   13692,
                   6652,
                   13696,
                   13698,
-                  12841
+                  12846
                 ]
               },
               "neck": {
-                "item_id": 249337,
-                "item_level": 289,
-                "icon": "inv_12_jewelry_devouringhost_necklace_bronze",
-                "name": "Ribbon of Coiled Malice",
+                "item_id": 272229,
+                "item_level": 308,
+                "icon": "inv_121_jewelry_neck03_purple",
+                "name": "Serpentine Talisman",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -687639,38 +687706,96 @@
                 "bonuses": [
                   6652,
                   13668,
-                  13335,
-                  12806
+                  12838
                 ]
               },
               "shoulder": {
-                "item_id": 275493,
-                "item_level": 292,
-                "icon": "inv_shoulder_plate_outdooramaniloa_c_01",
-                "name": "Preyhunter's Polished Pauldrons",
+                "item_id": 271454,
+                "item_level": 308,
+                "enchant": 8001,
+                "icon": "inv_shoulder_plate_raidwarriorulatek_d_01",
+                "name": "Raging Pauldrons of the Jade Warlord",
                 "item_quality": 4,
                 "is_legendary": false,
-                "is_azerite_armor": false,
-                "azerite_powers": [],
+                "is_azerite_armor": true,
+                "azerite_powers": [
+                  {
+                    "id": 580,
+                    "spell": {
+                      "id": 0,
+                      "school": 0,
+                      "icon": "inv_misc_questionmark",
+                      "name": "Unknown",
+                      "rank": null
+                    },
+                    "tier": 999
+                  },
+                  {
+                    "id": 580,
+                    "spell": {
+                      "id": 0,
+                      "school": 0,
+                      "icon": "inv_misc_questionmark",
+                      "name": "Unknown",
+                      "rank": null
+                    },
+                    "tier": 999
+                  },
+                  {
+                    "id": 580,
+                    "spell": {
+                      "id": 0,
+                      "school": 0,
+                      "icon": "inv_misc_questionmark",
+                      "name": "Unknown",
+                      "rank": null
+                    },
+                    "tier": 999
+                  },
+                  {
+                    "id": 580,
+                    "spell": {
+                      "id": 0,
+                      "school": 0,
+                      "icon": "inv_misc_questionmark",
+                      "name": "Unknown",
+                      "rank": null
+                    },
+                    "tier": 999
+                  },
+                  null
+                ],
                 "corruption": {
                   "added": 0,
                   "resisted": 0,
                   "total": 0
                 },
                 "domination_shards": [],
+                "tier": "36",
                 "gems": [],
                 "gems_detail": [],
-                "enchants": [],
-                "enchants_detail": [],
+                "enchants": [
+                  8001
+                ],
+                "enchants_detail": [
+                  {
+                    "id": 243991,
+                    "name": "Enchant Shoulders - Amirdrassil's Grace",
+                    "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
+                  }
+                ],
                 "bonuses": [
-                  12833,
+                  13334,
                   6652,
-                  13662
+                  12842,
+                  13694,
+                  13697,
+                  1561
                 ]
               },
               "back": {
                 "item_id": 272225,
-                "item_level": 308,
+                "item_level": 321,
                 "icon": "inv_cape_cloth_outdooramaniloa_c_01",
                 "name": "Pyrewalker's Mantle",
                 "item_quality": 4,
@@ -687690,14 +687815,15 @@
                 "bonuses": [
                   6652,
                   13662,
-                  12842
+                  12846
                 ]
               },
               "chest": {
-                "item_id": 272255,
-                "item_level": 308,
-                "icon": "inv_chest_plate_outdooramaniloa_c_01",
-                "name": "Pledgebearer's Cuirass",
+                "item_id": 271459,
+                "item_level": 321,
+                "enchant": 7987,
+                "icon": "inv_chest_plate_raidwarriorulatek_d_01",
+                "name": "Cuirass of the Jade Warlord",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -687708,14 +687834,25 @@
                   "total": 0
                 },
                 "domination_shards": [],
+                "tier": "36",
                 "gems": [],
                 "gems_detail": [],
-                "enchants": [],
-                "enchants_detail": [],
+                "enchants": [
+                  7987
+                ],
+                "enchants_detail": [
+                  {
+                    "id": 243977,
+                    "name": "Enchant Chest - Mark of the Worldsoul",
+                    "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
+                  }
+                ],
                 "bonuses": [
+                  12846,
                   6652,
-                  13662,
-                  12842
+                  13690,
+                  13698,
+                  1574
                 ]
               },
               "waist": {
@@ -687772,10 +687909,10 @@
                 ]
               },
               "hands": {
-                "item_id": 275491,
+                "item_id": 271457,
                 "item_level": 308,
-                "icon": "inv_glove_plate_outdooramaniloa_c_01",
-                "name": "Preyhunter's Polished Handguards",
+                "icon": "inv_glove_plate_raidwarriorulatek_d_01",
+                "name": "Jeweled Gauntlets of the Jade Warlord",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -687786,21 +687923,25 @@
                   "total": 0
                 },
                 "domination_shards": [],
+                "tier": "36",
                 "gems": [],
                 "gems_detail": [],
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
                   6652,
-                  13662,
-                  12838
+                  12838,
+                  13691,
+                  13697,
+                  1561
                 ]
               },
               "legs": {
-                "item_id": 251182,
-                "item_level": 308,
-                "icon": "inv_pant_plate_dungeonharronir_c_01",
-                "name": "Bedrock Breeches",
+                "item_id": 271455,
+                "item_level": 321,
+                "enchant": 8163,
+                "icon": "inv_pant_plate_raidwarriorulatek_d_01",
+                "name": "Greaves of the Jade Warlord",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -687811,24 +687952,33 @@
                   "total": 0
                 },
                 "domination_shards": [],
+                "tier": "36",
                 "gems": [],
                 "gems_detail": [],
-                "enchants": [],
-                "enchants_detail": [],
+                "enchants": [
+                  8163
+                ],
+                "enchants_detail": [
+                  {
+                    "id": 244643,
+                    "name": "41 Agi/Str & 27 Armor",
+                    "icon": "inv_12_profession_leatherworking_thalassian_amor_kit"
+                  }
+                ],
                 "bonuses": [
-                  13439,
-                  43,
-                  13662,
-                  12699,
-                  12838
+                  12846,
+                  6652,
+                  13693,
+                  13698,
+                  1574
                 ]
               },
               "feet": {
-                "item_id": 249954,
-                "item_level": 289,
+                "item_id": 272256,
+                "item_level": 321,
                 "enchant": 7963,
-                "icon": "inv_boot_plate_raidwarriormidnight_d_01",
-                "name": "Night Ender's Greatboots",
+                "icon": "inv_boot_plate_outdooramaniloa_c_01",
+                "name": "Pledgebearer's Sabatons",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -687852,18 +688002,17 @@
                   }
                 ],
                 "bonuses": [
-                  12806,
                   6652,
-                  13335,
-                  3174
+                  13662,
+                  12846
                 ]
               },
               "finger1": {
-                "item_id": 49812,
-                "item_level": 289,
+                "item_id": 272148,
+                "item_level": 305,
                 "enchant": 7967,
-                "icon": "inv_jewelry_ring_42",
-                "name": "Purloined Wedding Ring",
+                "icon": "inv_121_jewelry_ring03_purple",
+                "name": "Anguine Gyre",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -687875,13 +688024,13 @@
                 },
                 "domination_shards": [],
                 "gems": [
-                  240906
+                  240890
                 ],
                 "gems_detail": [
                   {
-                    "id": 240906,
-                    "name": "16 Crit & 7 Haste",
-                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_nature_red"
+                    "id": 240890,
+                    "name": "16 Haste & 7 Crit",
+                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_fire_green"
                   }
                 ],
                 "enchants": [
@@ -687895,19 +688044,17 @@
                   }
                 ],
                 "bonuses": [
-                  13440,
+                  12841,
                   6652,
-                  13668,
-                  12699,
-                  12806
+                  13668
                 ]
               },
               "finger2": {
-                "item_id": 268290,
-                "item_level": 298,
+                "item_id": 272147,
+                "item_level": 321,
                 "enchant": 7967,
-                "icon": "inv_12_jewelry_rutaani_ring_blue",
-                "name": "Sporecaller's Blooming Loop",
+                "icon": "inv_121_jewelry_ring01_purple",
+                "name": "Colubrine Band",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -687919,13 +688066,13 @@
                 },
                 "domination_shards": [],
                 "gems": [
-                  240906
+                  240890
                 ],
                 "gems_detail": [
                   {
-                    "id": 240906,
-                    "name": "16 Crit & 7 Haste",
-                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_nature_red"
+                    "id": 240890,
+                    "name": "16 Haste & 7 Crit",
+                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_fire_green"
                   }
                 ],
                 "enchants": [
@@ -687941,13 +688088,12 @@
                 "bonuses": [
                   6652,
                   13668,
-                  13335,
-                  13786
+                  12846
                 ]
               },
               "trinket1": {
                 "item_id": 274493,
-                "item_level": 305,
+                "item_level": 321,
                 "icon": "ability_fomor_boss_rune_green",
                 "name": "Effigy of Ula'tek's Faithful",
                 "item_quality": 4,
@@ -687966,12 +688112,12 @@
                 "enchants_detail": [],
                 "bonuses": [
                   6652,
-                  12841
+                  12846
                 ]
               },
               "trinket2": {
                 "item_id": 251792,
-                "item_level": 308,
+                "item_level": 321,
                 "icon": "inv_12_trinket_gloriuscrusaderskeepsake",
                 "name": "Glorious Crusader's Keepsake",
                 "item_quality": 4,
@@ -687989,13 +688135,13 @@
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
-                  12842
+                  12846
                 ]
               },
               "mainhand": {
                 "item_id": 237846,
                 "item_level": 318,
-                "enchant": 7983,
+                "enchant": 8689,
                 "icon": "inv_sword_2h_questbloodelf_b_01",
                 "name": "Blood Knight's Warblade",
                 "item_quality": 4,
@@ -688011,12 +688157,12 @@
                 "gems": [],
                 "gems_detail": [],
                 "enchants": [
-                  7983
+                  8689
                 ],
                 "enchants_detail": [
                   {
-                    "id": 243973,
-                    "name": "Enchant Weapon - Berserker's Rage",
+                    "id": 273072,
+                    "name": "Rite of the Hash'ey",
                     "icon": "inv_12_profession_enchanting_enchantedvellum_purple"
                   }
                 ],
@@ -702599,12 +702745,12 @@
           "talentsDetails": [],
           "gender": "female",
           "thumbnail": "tarren-mill/210/186158546-avatar.jpg",
-          "itemLevelEquipped": 334,
+          "itemLevelEquipped": 335,
           "items": {
-            "created_at": "2026-12-17T19:03:43.475Z",
-            "updated_at": "2026-12-17T19:03:43.475Z",
+            "created_at": "2026-12-24T13:59:02.093Z",
+            "updated_at": "2026-12-24T13:59:02.093Z",
             "source": "s3",
-            "item_level_equipped": 334,
+            "item_level_equipped": 335,
             "item_level_total": 0,
             "artifact_traits": 0,
             "corruption": {
@@ -702704,8 +702850,22 @@
                   "total": 0
                 },
                 "domination_shards": [],
-                "gems": [],
-                "gems_detail": [],
+                "gems": [
+                  240983,
+                  240916
+                ],
+                "gems_detail": [
+                  {
+                    "id": 240983,
+                    "name": "32 Primary",
+                    "icon": "inv_12_profession_jewelcrafting_epic_gem_cut_green"
+                  },
+                  {
+                    "id": 240916,
+                    "name": "16 Vers & 7 Haste",
+                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_nature_blue"
+                  }
+                ],
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
@@ -702719,6 +702879,7 @@
               "shoulder": {
                 "item_id": 271463,
                 "item_level": 334,
+                "enchant": 8031,
                 "icon": "inv_shoulder_plate_raidpaladinulatek_d_01",
                 "name": "Pauldrons of the Consecrated Flame",
                 "item_quality": 4,
@@ -702734,8 +702895,16 @@
                 "tier": "36",
                 "gems": [],
                 "gems_detail": [],
-                "enchants": [],
-                "enchants_detail": [],
+                "enchants": [
+                  8031
+                ],
+                "enchants_detail": [
+                  {
+                    "id": 244021,
+                    "name": "Enchant Shoulders - Silvermoon's Mending",
+                    "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
+                  }
+                ],
                 "bonuses": [
                   12854,
                   13335,
@@ -702855,10 +703024,10 @@
                 ]
               },
               "waist": {
-                "item_id": 272261,
-                "item_level": 321,
-                "icon": "inv_belt_plate_outdooramaniloa_c_01",
-                "name": "Pledgebearer's Girdle",
+                "item_id": 268259,
+                "item_level": 344,
+                "icon": "inv_belt_plate_raidpaladinulatek_d_01",
+                "name": "Girdle of Toxic Regret",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -702877,7 +703046,8 @@
                   6652,
                   13696,
                   13662,
-                  12846
+                  13335,
+                  13848
                 ]
               },
               "wrist": {
@@ -762674,8 +762844,8 @@
           "thumbnail": "tarren-mill/105/187102057-avatar.jpg",
           "itemLevelEquipped": 338,
           "items": {
-            "created_at": "2026-12-16T16:59:50.971Z",
-            "updated_at": "2026-12-16T16:59:50.971Z",
+            "created_at": "2026-12-24T16:08:09.786Z",
+            "updated_at": "2026-12-24T16:08:09.786Z",
             "source": "s3",
             "item_level_equipped": 338,
             "item_level_total": 0,
@@ -762909,8 +763079,16 @@
                   "total": 0
                 },
                 "domination_shards": [],
-                "gems": [],
-                "gems_detail": [],
+                "gems": [
+                  240908
+                ],
+                "gems_detail": [
+                  {
+                    "id": 240908,
+                    "name": "16 Crit & 7 Mast",
+                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_void_red"
+                  }
+                ],
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
@@ -762918,7 +763096,8 @@
                   13335,
                   12854,
                   13696,
-                  1587
+                  1587,
+                  13695
                 ]
               },
               "wrist": {
@@ -766239,8 +766418,8 @@
           "thumbnail": "tarren-mill/161/189189281-avatar.jpg",
           "itemLevelEquipped": 338,
           "items": {
-            "created_at": "2026-12-19T04:42:54.789Z",
-            "updated_at": "2026-12-19T04:42:54.789Z",
+            "created_at": "2026-12-24T17:24:34.925Z",
+            "updated_at": "2026-12-24T17:24:34.925Z",
             "source": "s3",
             "item_level_equipped": 338,
             "item_level_total": 0,
@@ -766554,10 +766733,10 @@
                 ]
               },
               "waist": {
-                "item_id": 268216,
-                "item_level": 334,
-                "icon": "inv_belt_mail_raidevokerulatek_d_01",
-                "name": "Cursed Reliquary Cincture",
+                "item_id": 244581,
+                "item_level": 331,
+                "icon": "inv_belt_mail_questbloodelf_b_01",
+                "name": "Farstrider's Trophy Belt",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -766573,11 +766752,16 @@
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
-                  6652,
-                  13696,
-                  13662,
-                  13335,
-                  12854
+                  12214,
+                  13667,
+                  12497,
+                  13751,
+                  14001,
+                  8960,
+                  12384,
+                  8791,
+                  13836,
+                  13696
                 ]
               },
               "wrist": {
@@ -851609,8 +851793,8 @@
           "thumbnail": "tarren-mill/141/191165069-avatar.jpg",
           "itemLevelEquipped": 337,
           "items": {
-            "created_at": "2026-12-17T15:19:40.153Z",
-            "updated_at": "2026-12-17T15:19:40.153Z",
+            "created_at": "2026-12-24T17:24:34.895Z",
+            "updated_at": "2026-12-24T17:24:34.895Z",
             "source": "s3",
             "item_level_equipped": 337,
             "item_level_total": 0,
@@ -852132,11 +852316,11 @@
                 ]
               },
               "mainhand": {
-                "item_id": 281056,
-                "item_level": 341,
+                "item_id": 271092,
+                "item_level": 344,
                 "enchant": 8689,
-                "icon": "inv_sword_1h_raidmidnight_d_01",
-                "name": "Sanctified Knight's Phoenixblade",
+                "icon": "inv_knife_1h_ulatekfang_d_01_spirit",
+                "name": "Jan'thrazet, the Soul Fang",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -852161,8 +852345,8 @@
                 ],
                 "bonuses": [
                   6652,
-                  13334,
-                  12856
+                  13335,
+                  13848
                 ]
               },
               "offhand": {
@@ -856344,12 +856528,12 @@
           "talentsDetails": [],
           "gender": "female",
           "thumbnail": "tarren-mill/145/191165073-avatar.jpg",
-          "itemLevelEquipped": 333,
+          "itemLevelEquipped": 335,
           "items": {
-            "created_at": "2026-12-17T13:38:40.378Z",
-            "updated_at": "2026-12-17T13:38:40.378Z",
+            "created_at": "2026-12-24T17:24:36.544Z",
+            "updated_at": "2026-12-24T17:24:36.544Z",
             "source": "s3",
-            "item_level_equipped": 333,
+            "item_level_equipped": 335,
             "item_level_total": 0,
             "artifact_traits": 0,
             "corruption": {
@@ -856469,8 +856653,7 @@
               },
               "shoulder": {
                 "item_id": 271544,
-                "item_level": 321,
-                "enchant": 8001,
+                "item_level": 334,
                 "icon": "inv_shoulder_cloth_raidwarlockulatek_d_01",
                 "name": "Spires of the Damned Necrolyte",
                 "item_quality": 4,
@@ -856486,22 +856669,14 @@
                 "tier": "36",
                 "gems": [],
                 "gems_detail": [],
-                "enchants": [
-                  8001
-                ],
-                "enchants_detail": [
-                  {
-                    "id": 243991,
-                    "name": "Enchant Shoulders - Amirdrassil's Grace",
-                    "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
-                  }
-                ],
+                "enchants": [],
+                "enchants_detail": [],
                 "bonuses": [
-                  13334,
+                  13335,
                   13694,
                   6652,
                   13697,
-                  12846
+                  12854
                 ]
               },
               "back": {
@@ -856782,7 +856957,7 @@
               },
               "finger2": {
                 "item_id": 268252,
-                "item_level": 321,
+                "item_level": 334,
                 "enchant": 7967,
                 "icon": "inv_121_jewelry_ring03_red",
                 "name": "Apex Brute's Claw Ring",
@@ -856820,7 +856995,7 @@
                   6652,
                   13668,
                   13334,
-                  12850
+                  12854
                 ]
               },
               "trinket1": {
@@ -871950,7 +872125,7 @@
         "stream": null
       }
     ],
-    "fetchedAt": "2026-12-24T13:25:04.679Z"
+    "fetchedAt": "2026-12-24T19:49:52.799Z"
   },
   "eu/twisting-nether/Method": {
     "guild": {
@@ -1221645,12 +1221820,12 @@
           "talentsDetails": [],
           "gender": "male",
           "thumbnail": "draenor/165/190277541-avatar.jpg",
-          "itemLevelEquipped": 314,
+          "itemLevelEquipped": 316,
           "items": {
-            "created_at": "2026-12-23T13:18:03.077Z",
-            "updated_at": "2026-12-23T13:18:03.077Z",
+            "created_at": "2026-12-24T16:26:06.185Z",
+            "updated_at": "2026-12-24T16:26:06.185Z",
             "source": "s3",
-            "item_level_equipped": 314,
+            "item_level_equipped": 316,
             "item_level_total": 0,
             "artifact_traits": 0,
             "corruption": {
@@ -1221879,7 +1222054,7 @@
               },
               "waist": {
                 "item_id": 251155,
-                "item_level": 292,
+                "item_level": 308,
                 "icon": "inv_belt_mail_dungeonharronir_c_01",
                 "name": "Tribal Defender's Cord",
                 "item_quality": 4,
@@ -1221897,12 +1222072,12 @@
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
-                  12833,
                   13439,
                   6652,
                   13695,
                   13662,
-                  12699
+                  12699,
+                  12838
                 ]
               },
               "wrist": {
@@ -1221935,7 +1222110,7 @@
               },
               "hands": {
                 "item_id": 272249,
-                "item_level": 302,
+                "item_level": 305,
                 "icon": "inv_glove_mail_outdooramaniloa_c_01",
                 "name": "Galerider's Chain Clasps",
                 "item_quality": 4,
@@ -1221956,7 +1222131,7 @@
                   6652,
                   11215,
                   13662,
-                  12836
+                  12837
                 ]
               },
               "legs": {
@@ -1222116,7 +1222291,7 @@
               },
               "trinket1": {
                 "item_id": 274495,
-                "item_level": 311,
+                "item_level": 321,
                 "icon": "inv_bfa_paragoncache_tortollanseekers",
                 "name": "Pulse Seeker's Oculus",
                 "item_quality": 4,
@@ -1222135,7 +1222310,7 @@
                 "enchants_detail": [],
                 "bonuses": [
                   6652,
-                  12843
+                  12846
                 ]
               },
               "trinket2": {
@@ -1222166,7 +1222341,7 @@
               },
               "mainhand": {
                 "item_id": 245770,
-                "item_level": 331,
+                "item_level": 337,
                 "enchant": 8041,
                 "icon": "inv_staff_2h_dungeonharronir_c_02",
                 "name": "Aln'hara Cane",
@@ -1222195,6 +1222370,7 @@
                 "bonuses": [
                   12214,
                   13667,
+                  13852,
                   12497,
                   13751,
                   14004,
@@ -1236821,12 +1236997,12 @@
           "talentsDetails": [],
           "gender": "male",
           "thumbnail": "twisting-nether/168/197537704-avatar.jpg",
-          "itemLevelEquipped": 312,
+          "itemLevelEquipped": 320,
           "items": {
-            "created_at": "2026-12-23T13:18:09.771Z",
-            "updated_at": "2026-12-23T13:18:09.771Z",
+            "created_at": "2026-12-24T17:19:21.902Z",
+            "updated_at": "2026-12-24T17:19:21.902Z",
             "source": "s3",
-            "item_level_equipped": 312,
+            "item_level_equipped": 320,
             "item_level_total": 0,
             "artifact_traits": 0,
             "corruption": {
@@ -1236839,60 +1237015,13 @@
             "items": {
               "head": {
                 "item_id": 271564,
-                "item_level": 292,
-                "enchant": 8017,
+                "item_level": 321,
                 "icon": "inv_helm_cloth_raidmageulatek_d_01",
                 "name": "Crown of the Primal Leywarden",
                 "item_quality": 4,
                 "is_legendary": false,
-                "is_azerite_armor": true,
-                "azerite_powers": [
-                  {
-                    "id": 580,
-                    "spell": {
-                      "id": 0,
-                      "school": 0,
-                      "icon": "inv_misc_questionmark",
-                      "name": "Unknown",
-                      "rank": null
-                    },
-                    "tier": 999
-                  },
-                  {
-                    "id": 580,
-                    "spell": {
-                      "id": 0,
-                      "school": 0,
-                      "icon": "inv_misc_questionmark",
-                      "name": "Unknown",
-                      "rank": null
-                    },
-                    "tier": 999
-                  },
-                  {
-                    "id": 580,
-                    "spell": {
-                      "id": 0,
-                      "school": 0,
-                      "icon": "inv_misc_questionmark",
-                      "name": "Unknown",
-                      "rank": null
-                    },
-                    "tier": 999
-                  },
-                  {
-                    "id": 580,
-                    "spell": {
-                      "id": 0,
-                      "school": 0,
-                      "icon": "inv_misc_questionmark",
-                      "name": "Unknown",
-                      "rank": null
-                    },
-                    "tier": 999
-                  },
-                  null
-                ],
+                "is_azerite_armor": false,
+                "azerite_powers": [],
                 "corruption": {
                   "added": 0,
                   "resisted": 0,
@@ -1236902,23 +1237031,14 @@
                 "tier": "36",
                 "gems": [],
                 "gems_detail": [],
-                "enchants": [
-                  8017
-                ],
-                "enchants_detail": [
-                  {
-                    "id": 244007,
-                    "name": "Enchant Helm - Empowered Rune of Avoidance",
-                    "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
-                  }
-                ],
+                "enchants": [],
+                "enchants_detail": [],
                 "bonuses": [
                   6652,
-                  12833,
                   13696,
                   13692,
                   13698,
-                  1545
+                  12846
                 ]
               },
               "neck": {
@@ -1236958,7 +1237078,7 @@
               },
               "shoulder": {
                 "item_id": 271562,
-                "item_level": 308,
+                "item_level": 321,
                 "enchant": 8001,
                 "icon": "inv_shoulder_cloth_raidmageulatek_d_01",
                 "name": "Primal Leywarden's Manaflux",
@@ -1236989,12 +1237109,12 @@
                   6652,
                   13694,
                   13697,
-                  12842
+                  12846
                 ]
               },
               "back": {
                 "item_id": 275525,
-                "item_level": 305,
+                "item_level": 321,
                 "icon": "inv_cape_plate_outdooramaniloa_c_01",
                 "name": "Preyhunter's Polished Cloak",
                 "item_quality": 4,
@@ -1237012,14 +1237132,14 @@
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
-                  12841,
                   6652,
-                  13662
+                  13662,
+                  12846
                 ]
               },
               "chest": {
                 "item_id": 271567,
-                "item_level": 305,
+                "item_level": 321,
                 "icon": "inv_robe_cloth_raidmageulatek_d_01",
                 "name": "Crest of the Primal Leywarden",
                 "item_quality": 4,
@@ -1237039,10 +1237159,9 @@
                 "enchants_detail": [],
                 "bonuses": [
                   6652,
-                  12841,
                   13690,
                   13698,
-                  1558
+                  12846
                 ]
               },
               "waist": {
@@ -1237081,7 +1237200,7 @@
               },
               "wrist": {
                 "item_id": 272238,
-                "item_level": 308,
+                "item_level": 321,
                 "icon": "inv_bracer_cloth_outdooramaniloa_c_01",
                 "name": "Pyrewalker's Wraps",
                 "item_quality": 4,
@@ -1237102,12 +1237221,12 @@
                   6652,
                   13696,
                   13662,
-                  12842
+                  12846
                 ]
               },
               "hands": {
                 "item_id": 271565,
-                "item_level": 318,
+                "item_level": 321,
                 "enchant": 8727,
                 "icon": "inv_glove_cloth_raidmageulatek_d_01",
                 "name": "Primal Leywarden's Manashapers",
@@ -1237136,10 +1237255,9 @@
                 ],
                 "bonuses": [
                   6652,
-                  12849,
                   13691,
                   13697,
-                  1571
+                  12850
                 ]
               },
               "legs": {
@@ -1237295,7 +1237413,7 @@
               },
               "trinket1": {
                 "item_id": 281215,
-                "item_level": 298,
+                "item_level": 308,
                 "icon": "inv_misc_questionmark",
                 "name": "Twisted Horror's Tendril",
                 "item_quality": 4,
@@ -1237315,13 +1237433,13 @@
                 "bonuses": [
                   6652,
                   13333,
-                  12835,
-                  11215
+                  11215,
+                  12838
                 ]
               },
               "trinket2": {
                 "item_id": 250215,
-                "item_level": 298,
+                "item_level": 308,
                 "icon": "inv_alchemy_90_flask_red",
                 "name": "Freightrunner's Flask",
                 "item_quality": 4,
@@ -1237342,15 +1237460,14 @@
                   13439,
                   6652,
                   12699,
-                  12835
+                  12838
                 ]
               },
               "mainhand": {
-                "item_id": 272273,
+                "item_id": 272266,
                 "item_level": 321,
-                "enchant": 8689,
-                "icon": "inv_staff_2h_outdooramaniloa_c_01",
-                "name": "Enshrined Ceremonial Scepter",
+                "icon": "inv_knife_1h_outdooramaniloa_c_01",
+                "name": "Forgotten Eidolon's Dagger",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -1237363,19 +1237480,43 @@
                 "domination_shards": [],
                 "gems": [],
                 "gems_detail": [],
-                "enchants": [
-                  8689
-                ],
-                "enchants_detail": [
-                  {
-                    "id": 273072,
-                    "name": "Rite of the Hash'ey",
-                    "icon": "inv_12_profession_enchanting_enchantedvellum_purple"
-                  }
-                ],
+                "enchants": [],
+                "enchants_detail": [],
                 "bonuses": [
                   6652,
                   12846
+                ]
+              },
+              "offhand": {
+                "item_id": 245769,
+                "item_level": 337,
+                "icon": "inv_offhand_1h_dungeonharronir_c_01",
+                "name": "Aln'hara Lantern",
+                "item_quality": 4,
+                "is_legendary": false,
+                "is_azerite_armor": false,
+                "azerite_powers": [],
+                "corruption": {
+                  "added": 0,
+                  "resisted": 0,
+                  "total": 0
+                },
+                "domination_shards": [],
+                "gems": [],
+                "gems_detail": [],
+                "enchants": [],
+                "enchants_detail": [],
+                "bonuses": [
+                  12214,
+                  13667,
+                  13852,
+                  12497,
+                  13751,
+                  14001,
+                  13771,
+                  8960,
+                  8790,
+                  13836
                 ]
               }
             }
@@ -1238086,6 +1238227,6 @@
         "stream": null
       }
     ],
-    "fetchedAt": "2026-12-24T13:25:10.516Z"
+    "fetchedAt": "2026-12-24T19:49:57.830Z"
   }
 }
