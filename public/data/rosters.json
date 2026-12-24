@@ -268974,8 +268974,8 @@
           "thumbnail": "illidan/111/232092015-avatar.jpg",
           "itemLevelEquipped": 338,
           "items": {
-            "created_at": "2026-12-16T21:08:39.147Z",
-            "updated_at": "2026-12-16T21:08:39.147Z",
+            "created_at": "2026-12-24T22:04:06.441Z",
+            "updated_at": "2026-12-24T22:04:06.441Z",
             "source": "s3",
             "item_level_equipped": 338,
             "item_level_total": 0,
@@ -269208,8 +269208,16 @@
                   "total": 0
                 },
                 "domination_shards": [],
-                "gems": [],
-                "gems_detail": [],
+                "gems": [
+                  240908
+                ],
+                "gems_detail": [
+                  {
+                    "id": 240908,
+                    "name": "16 Crit & 7 Mast",
+                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_void_red"
+                  }
+                ],
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
@@ -269217,7 +269225,8 @@
                   13696,
                   13662,
                   13335,
-                  12854
+                  12854,
+                  13695
                 ]
               },
               "wrist": {
@@ -435562,7 +435571,7 @@
         "character": {
           "id": 310413419,
           "persona_id": 57273191,
-          "name": "Thdlockq",
+          "name": "Thdlockq-310413419",
           "class": {
             "id": 9,
             "name": "Warlock",
@@ -435586,7 +435595,7 @@
             "patch": "1.0.0",
             "ordinal": 1
           },
-          "path": "/characters/us/illidan/Thdlockq",
+          "path": "/characters/us/illidan/Thdlockq-310413419",
           "realm": {
             "id": 369,
             "connectedRealmId": 207,
@@ -436251,7 +436260,7 @@
         "character": {
           "id": 310413603,
           "persona_id": 57273191,
-          "name": "Thdlocko",
+          "name": "Thdlocko-310413603",
           "class": {
             "id": 9,
             "name": "Warlock",
@@ -436275,7 +436284,7 @@
             "patch": "1.0.0",
             "ordinal": 1
           },
-          "path": "/characters/us/illidan/Thdlocko",
+          "path": "/characters/us/illidan/Thdlocko-310413603",
           "realm": {
             "id": 369,
             "connectedRealmId": 207,
@@ -436301,8 +436310,8 @@
           "thumbnail": "illidan/221/233636061-avatar.jpg",
           "itemLevelEquipped": 337,
           "items": {
-            "created_at": "2026-12-16T21:33:53.636Z",
-            "updated_at": "2026-12-16T21:33:53.636Z",
+            "created_at": "2026-12-24T21:16:21.331Z",
+            "updated_at": "2026-12-24T21:16:21.331Z",
             "source": "s3",
             "item_level_equipped": 337,
             "item_level_total": 0,
@@ -436535,8 +436544,16 @@
                   "total": 0
                 },
                 "domination_shards": [],
-                "gems": [],
-                "gems_detail": [],
+                "gems": [
+                  240908
+                ],
+                "gems_detail": [
+                  {
+                    "id": 240908,
+                    "name": "16 Crit & 7 Mast",
+                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_void_red"
+                  }
+                ],
                 "enchants": [],
                 "enchants_detail": [],
                 "bonuses": [
@@ -436544,7 +436561,8 @@
                   13696,
                   13662,
                   13335,
-                  12854
+                  12854,
+                  13695
                 ]
               },
               "wrist": {
@@ -439721,7 +439739,7 @@
         "stream": null
       }
     ],
-    "fetchedAt": "2026-12-24T19:49:48.136Z"
+    "fetchedAt": "2026-12-24T23:57:47.892Z"
   },
   "eu/tarren-mill/Echo": {
     "guild": {
@@ -516492,8 +516510,8 @@
           "thumbnail": "tarren-mill/80/183774544-avatar.jpg",
           "itemLevelEquipped": 337,
           "items": {
-            "created_at": "2026-12-17T23:16:52.233Z",
-            "updated_at": "2026-12-17T23:16:52.233Z",
+            "created_at": "2026-12-24T22:48:43.171Z",
+            "updated_at": "2026-12-24T22:48:43.171Z",
             "source": "s3",
             "item_level_equipped": 337,
             "item_level_total": 0,
@@ -517086,11 +517104,10 @@
                 ]
               },
               "offhand": {
-                "item_id": 268201,
-                "item_level": 328,
-                "enchant": 8689,
-                "icon": "inv_glaive_1h_ulatek_d_01",
-                "name": "Venomous Boneglaive",
+                "item_id": 237840,
+                "item_level": 337,
+                "icon": "inv_glaive_1h_questbloodelf_b_01",
+                "name": "Spellbreaker's Warglaive",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -517103,20 +517120,19 @@
                 "domination_shards": [],
                 "gems": [],
                 "gems_detail": [],
-                "enchants": [
-                  8689
-                ],
-                "enchants_detail": [
-                  {
-                    "id": 273072,
-                    "name": "Rite of the Hash'ey",
-                    "icon": "inv_12_profession_enchanting_enchantedvellum_purple"
-                  }
-                ],
+                "enchants": [],
+                "enchants_detail": [],
                 "bonuses": [
-                  6652,
-                  13334,
-                  12848
+                  12214,
+                  13667,
+                  13852,
+                  12497,
+                  13751,
+                  14001,
+                  13771,
+                  8960,
+                  8791,
+                  13836
                 ]
               }
             }
@@ -672729,12 +672745,12 @@
           "talentsDetails": [],
           "gender": "female",
           "thumbnail": "tarren-mill/195/189638851-avatar.jpg",
-          "itemLevelEquipped": 335,
+          "itemLevelEquipped": 337,
           "items": {
-            "created_at": "2026-12-17T22:27:47.930Z",
-            "updated_at": "2026-12-17T22:27:47.930Z",
+            "created_at": "2026-12-24T22:53:45.817Z",
+            "updated_at": "2026-12-24T22:53:45.817Z",
             "source": "s3",
-            "item_level_equipped": 335,
+            "item_level_equipped": 337,
             "item_level_total": 0,
             "artifact_traits": 0,
             "corruption": {
@@ -673050,8 +673066,7 @@
               },
               "hands": {
                 "item_id": 271538,
-                "item_level": 321,
-                "enchant": 8730,
+                "item_level": 334,
                 "icon": "inv_glove_leather_raiddemonhunterulatek_d_01",
                 "name": "Abyssal Doomhound's Studded Gauntlets",
                 "item_quality": 4,
@@ -673067,22 +673082,15 @@
                 "tier": "36",
                 "gems": [],
                 "gems_detail": [],
-                "enchants": [
-                  8730
-                ],
-                "enchants_detail": [
-                  {
-                    "id": 283998,
-                    "name": "|cnIQ4:Ancient Hash'ey Battle Art: Eye of the Lynx|r",
-                    "icon": "inv_10_inscription2_repcontracts_trade_archaeology_apexisscroll_uprez_color3"
-                  }
-                ],
+                "enchants": [],
+                "enchants_detail": [],
                 "bonuses": [
-                  12846,
-                  6652,
+                  13335,
+                  12854,
+                  43,
                   13691,
                   13697,
-                  1574
+                  1587
                 ]
               },
               "legs": {
@@ -673195,11 +673203,10 @@
                 ]
               },
               "finger2": {
-                "item_id": 281029,
-                "item_level": 321,
-                "enchant": 7967,
-                "icon": "inv_misc_questionmark",
-                "name": "Band of the Swarmcaller",
+                "item_id": 240949,
+                "item_level": 331,
+                "icon": "inv_12_profession_jewelcrafting_ring4_gold",
+                "name": "Masterwork Sin'dorei Band",
                 "item_quality": 4,
                 "is_legendary": false,
                 "is_azerite_armor": false,
@@ -673210,31 +673217,18 @@
                   "total": 0
                 },
                 "domination_shards": [],
-                "gems": [
-                  240890
-                ],
-                "gems_detail": [
-                  {
-                    "id": 240890,
-                    "name": "16 Haste & 7 Crit",
-                    "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_fire_green"
-                  }
-                ],
-                "enchants": [
-                  7967
-                ],
-                "enchants_detail": [
-                  {
-                    "id": 243957,
-                    "name": "Enchant Ring - Eyes of the Eagle",
-                    "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
-                  }
-                ],
+                "gems": [],
+                "gems_detail": [],
+                "enchants": [],
+                "enchants_detail": [],
                 "bonuses": [
-                  6652,
-                  13668,
-                  13334,
-                  12850
+                  12214,
+                  13667,
+                  12497,
+                  13751,
+                  14001,
+                  8791,
+                  13836
                 ]
               },
               "trinket1": {
@@ -872125,7 +872119,7 @@
         "stream": null
       }
     ],
-    "fetchedAt": "2026-12-24T19:49:52.799Z"
+    "fetchedAt": "2026-12-24T23:57:51.706Z"
   },
   "eu/twisting-nether/Method": {
     "guild": {
@@ -1238227,6 +1238221,6 @@
         "stream": null
       }
     ],
-    "fetchedAt": "2026-12-24T19:49:57.830Z"
+    "fetchedAt": "2026-12-24T23:57:56.314Z"
   }
 }
